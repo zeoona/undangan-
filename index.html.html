@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Undangan Acara</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                  url('background.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: #333;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      padding: 24px;
+      text-align: center;
+    }
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 0;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    .cover {
+      position: relative;
+      width: 100%;
+      height: 260px;
+    }
+    .cover img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .cover-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.6));
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 16px;
+    }
+    h1 {
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+    h2 {
+      font-weight: 400;
+      margin-top: 0;
+      color: #fff;
+    }
+    .divider {
+      width: 60px;
+      height: 3px;
+      background: #c59d5f;
+      margin: 20px auto;
+      border-radius: 2px;
+    }
+    .info {
+      margin: 16px 0;
+      line-height: 1.6;
+    }
+    .highlight {
+      font-size: 18px;
+      font-weight: 500;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 12px 28px;
+      background: #c59d5f;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #b0894f;
+    }
+    footer {
+      margin-top: 24px;
+      font-size: 13px;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="cover">
+        <img src="foto-undangan.jpg" alt="Sampul Undangan" />
+        <div class="cover-overlay">
+          <h2>Undangan Spesial</h2>
+          <h1>Ngopi Bersama</h1>
+        </div>
+      </div>
+      <h2>Undangan Spesial</h2>
+      <h1>Ngopi Bersama</h1>
+      <div class="divider"></div>
+
+      <p class="info">
+        Dengan hormat kami mengundang Bapak/Ibu/Saudara/i
+        untuk menghadiri acara:
+      </p>
+
+      <p class="highlight">Ngopi uneng Roy</p>
+
+      <p class="info">
+        🗓️ setiap hari<br />
+        ⏰ Pukul 04.00 - 23.00 WIB<br />
+        📍 Lokasi Acara
+      </p>
+
+      <p class="info">
+        Merupakan suatu kehormatan dan kebahagiaan bagi kami
+        apabila Anda berkenan hadir.
+      </p>
+
+      <a class="btn" href="https://www.google.com/maps/place/2%C2%B013'38.0%22S+113%C2%B053'56.6%22E/@-2.227215,113.8964731,17z" target="_blank">📍 Petunjuk Arah ke Lokasi</a>
+
+      <div style="margin-top:24px; border-radius:16px; overflow:hidden;">
+        <iframe 
+          src="https://www.google.com/maps?q=-2.227215,113.899048&output=embed" 
+          width="100%" 
+          height="250" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy">
+        </iframe>
+      </div>
+
+      <footer>
+        <p>Hormat kami,<br />Panitia / Tuan Rumah</p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
